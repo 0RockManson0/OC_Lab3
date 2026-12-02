@@ -1,0 +1,94 @@
+{
+  "environment": {
+    "os": "Linux-6.19.14+kali-amd64-x86_64-with-glibc2.42",
+    "kernel": "6.19.14+kali-amd64",
+    "python": "3.13.12",
+    "numpy": "2.3.5",
+    "ram": "total        used        free      shared  buff/cache   available\nMem:           3.8Gi       2.1Gi       650Mi        27Mi       1.3Gi       1.7Gi\nSwap:          953Mi          0B       953Mi",
+    "page_size": 4096,
+    "cpu": "Model name:                              AMD Ryzen 7 7435HS"
+  },
+  "experiment1": {
+    "page_size": 4096,
+    "block_size": 268435456,
+    "pages": 65536,
+    "checksum": 0,
+    "read_ms": 2.513,
+    "write1_ms": 181.586,
+    "write2_ms": 3.421,
+    "write_verification": {
+      "0": 2,
+      "4096": 2,
+      "8192": 2,
+      "268431360": 2
+    },
+    "rows": [
+      {
+        "stage": "Начало",
+        "vmsize_mib": 53.234,
+        "rss_mib": 27.363,
+        "minor_faults": 4112,
+        "minor_faults_delta": null
+      },
+      {
+        "stage": "После выделения",
+        "vmsize_mib": 309.27,
+        "rss_mib": 27.406,
+        "minor_faults": 4120,
+        "minor_faults_delta": 8
+      },
+      {
+        "stage": "После первого чтения",
+        "vmsize_mib": 309.27,
+        "rss_mib": 27.406,
+        "minor_faults": 4248,
+        "minor_faults_delta": 128,
+        "time_ms": 2.513
+      },
+      {
+        "stage": "После первой записи",
+        "vmsize_mib": 309.27,
+        "rss_mib": 283.406,
+        "minor_faults": 28394,
+        "minor_faults_delta": 24146,
+        "time_ms": 181.586
+      },
+      {
+        "stage": "После повторной записи",
+        "vmsize_mib": 309.27,
+        "rss_mib": 283.41,
+        "minor_faults": 28394,
+        "minor_faults_delta": 0,
+        "time_ms": 3.421
+      },
+      {
+        "stage": "После освобождения",
+        "vmsize_mib": 53.27,
+        "rss_mib": 27.41,
+        "minor_faults": 28394,
+        "minor_faults_delta": null
+      }
+    ],
+    "method": "Анонимное отображение mmap, MAP_PRIVATE | MAP_ANONYMOUS"
+  },
+  "experiment2": {
+    "n": 8192,
+    "array_bytes": 268435456,
+    "row_sum": 2251799780130816,
+    "column_sum": 2251799780130816,
+    "row_times_ms": [
+      44.36,
+      41.768,
+      44.189
+    ],
+    "column_times_ms": [
+      3058.643,
+      2800.8,
+      3134.302
+    ],
+    "row_average_ms": 43.439,
+    "column_average_ms": 2997.915,
+    "column_slower_ratio": 69.015,
+    "page_size": 4096
+  }
+}
